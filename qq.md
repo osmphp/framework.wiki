@@ -1,3 +1,3 @@
 qq
 
-[pp](pp)
+[pp](qq/pp)
